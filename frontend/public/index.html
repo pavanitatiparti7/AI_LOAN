@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Smart Loan Approval</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      function checkProfession() {
+        var profession = document.getElementById("profession").value;
+
+        if(profession === "Student"){
+          document.getElementById("employmentSection").style.display = "none";
+          document.getElementById("studentSection").style.display = "block";
+        } else {
+          document.getElementById("employmentSection").style.display = "block";
+          document.getElementById("studentSection").style.display = "none";
+        }
+      }
+    </script>
+  </body>
+</html>
